@@ -1,0 +1,15 @@
+---
+title: "Gabriel de Paula Aguiar"
+image: "Perfil.PNG"
+links: 
+  - label: GitHub
+    url: "https://github.com/gabriel-dpaula-eng"
+  - label: Email
+    url: "mailto:gabriel-dpaula@aluno.ufsj.edu.br"
+  - label: Relatórios
+    url: "./relatorio/index.html"
+output:
+  postcards::jolla
+---
+ 
+Aluno de Graduação em Engenharia Química 
